@@ -2,7 +2,7 @@
 
 **Guides**
 
-* [[Create|Create-a-new-document]]
+* [[Create a new document|Create-a-new-document]]
 
 **Development**
 
