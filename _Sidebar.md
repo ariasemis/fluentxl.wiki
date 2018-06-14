@@ -1,9 +1,9 @@
 [[Home]]
 
-## Guides
+**Guides**
 
 * [[Create|Create-a-new-document]]
 
-## Development
+**Development**
 
 * [[Notes on the implementation|Notes-on-the-implementation]]
